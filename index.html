@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primo Bar & Grill - Изискан Вкус и Уют</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Three.js & Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Primo <span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Начало</a></li>
+                    <li><a href="#about" class="nav-link">За нас</a></li>
+                    <li><a href="#menu" class="nav-link">Меню</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерия</a></li>
+                    <li><a href="#contact" class="nav-link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Bar & Grill</span>
+            <h1 class="hero-title">Вкусът на<br>Съвършенството</h1>
+            <a href="#menu" class="btn">Разгледай Менюто</a>
+        </div>
+    </section>
+
+    <!-- About / Features Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Нашето Убежище</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.2">
+                    <div class="feature-icon"><ion-icon name="leaf-outline"></ion-icon></div>
+                    <h3>Лятна Градина</h3>
+                    <p>Насладете се на уютни беседки и зеленина, далеч от градския шум. Идеалното място за релакс.</p>
+                </div>
+                <div class="feature-card reveal" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.2">
+                    <div class="feature-icon"><ion-icon name="restaurant-outline"></ion-icon></div>
+                    <h3>Авторска Кухня</h3>
+                    <p>Подбрани специалитети, приготвени с внимание към детайла и най-пресните сезонни продукти.</p>
+                </div>
+                <div class="feature-card reveal" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.2">
+                    <div class="feature-icon"><ion-icon name="wine-outline"></ion-icon></div>
+                    <h3>Селектирани Напитки</h3>
+                    <p>Богата листа от вина и авторски коктейли, които допълват перфектно всяко ястие.</p>
+                </div>
+                <div class="feature-card reveal" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.2">
+                    <div class="feature-icon"><ion-icon name="musical-notes-outline"></ion-icon></div>
+                    <h3>Специални Събития</h3>
+                    <p>Организираме вашите незабравими празници - рождени дни, сватби и фирмени партита.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <h2 class="section-title reveal">Нашето Меню</h2>
+            <div class="menu-tabs reveal">
+                <button class="menu-tab active" data-filter="all">Всички</button>
+                <button class="menu-tab" data-filter="main">Основни</button>
+                <button class="menu-tab" data-filter="grill">Скара</button>
+                <button class="menu-tab" data-filter="drinks">Напитки</button>
+            </div>
+
+            <div class="menu-grid reveal">
+                <!-- Menu Item 1 -->
+                <div class="menu-item" data-category="grill" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Рибай Стек</h3>
+                            <span class="price">45 лв.</span>
+                        </div>
+                        <p class="menu-desc">Премиум говеждо месо, поднесено с гриловани зеленчуци и домашен сос.</p>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-item" data-category="grill" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Свински Ребърца</h3>
+                            <span class="price">28 лв.</span>
+                        </div>
+                        <p class="menu-desc">Бавно печени ребра с BBQ глазура и пържени картофи.</p>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-item" data-category="main" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Примо Бургер</h3>
+                            <span class="price">22 лв.</span>
+                        </div>
+                        <p class="menu-desc">100% телешко, чедър, карамелизиран лук и специален Примо сос.</p>
+                    </div>
+                </div>
+                <!-- Menu Item 4 -->
+                <div class="menu-item" data-category="main" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Пъстърва на Грамаж</h3>
+                            <span class="price">18 лв.</span>
+                        </div>
+                        <p class="menu-desc">Прясна пъстърва на скара с лимонов дресинг.</p>
+                    </div>
+                </div>
+                <!-- Menu Item 5 (Drinks) -->
+                <div class="menu-item" data-category="drinks" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Aperol Spritz</h3>
+                            <span class="price">12 лв.</span>
+                        </div>
+                        <p class="menu-desc">Просеко, Аперол, сода и резен портокал.</p>
+                    </div>
+                </div>
+                <!-- Menu Item 6 (Drinks) -->
+                <div class="menu-item" data-category="drinks" data-tilt data-tilt-max="5" data-tilt-scale="1.02">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3>Домашна Лимонада</h3>
+                            <span class="price">6 лв.</span>
+                        </div>
+                        <p class="menu-desc">Прясно изцедени лимони, мента и мед.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;" class="reveal">
+                <button class="btn" onclick="openMenuModal()">Виж Цялото Меню</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Modal -->
+    <div id="menuModal" class="modal">
+        <span class="close-modal" onclick="closeMenuModal()">&times;</span>
+        <img class="modal-content" src="assets/full_menu.jpg" alt="Full Menu">
+    </div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title reveal">Галерия</h2>
+            <div class="gallery-grid reveal">
+                <div class="gallery-item" data-tilt data-tilt-reverse="true"><img src="assets/dish_salad.jpg"
+                        alt="Салата цезар със скариди"></div>
+                <div class="gallery-item" data-tilt data-tilt-reverse="true"><img src="assets/dish_side.jpg"
+                        alt="Шоколадово суфле"></div>
+                <div class="gallery-item" data-tilt data-tilt-reverse="true"><img src="assets/dish_pizza.jpg"
+                        alt="Пица Примо"></div>
+                <div class="gallery-item" data-tilt data-tilt-reverse="true"><img src="assets/dish_burger.jpg"
+                        alt="Крафт Бургер"></div>
+                <div class="gallery-item" data-tilt data-tilt-reverse="true"><img src="assets/dish_main.png"
+                        alt="Основно ястие"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section" style="padding: 0;">
+        <iframe src="https://maps.google.com/maps?q=Primo+Bar+%26+Grill,+Shumen&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="450" style="border:0; filter: grayscale(1) invert(1) contrast(0.8);" allowfullscreen=""
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Primo Bar & Grill</h4>
+                    <p>Най-доброто място за вашите<br>специални моменти.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакти</h4>
+                    <p><ion-icon name="call-outline"></ion-icon> +359 89 123 4567</p>
+                    <!-- Placeholder phone, sticking to generic if not found -->
+                    <p><ion-icon name="location-outline"></ion-icon> бул. „Симеон Велики“ 47, Шумен</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Работно Време</h4>
+                    <p>Понеделник - Неделя</p>
+                    <p>10:00 - 23:00</p>
+                    <div class="social-links" style="margin-top: 1.5rem;">
+                        <a href="https://www.facebook.com/PrimoBarGrill"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="https://www.instagram.com/primo_bar_grill/"><ion-icon
+                                name="logo-instagram"></ion-icon></a>
+                        <a
+                            href="https://www.tripadvisor.bg/Restaurant_Review-g256856-d1266122-Primo_Bar_Grill-Shumen.html"><ion-icon
+                                name="logo-tripadvisor"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Primo Bar & Grill. Всички права запазени.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for Scroll Reveal -->
+    <script>
+        window.addEventListener('scroll', reveal);
+
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+
+            for (var i = 0; i < reveals.length; i++) {
+                var windowheight = window.innerHeight;
+                var revealtop = reveals[i].getBoundingClientRect().top;
+                var revealpoint = 150;
+
+                if (revealtop < windowheight - revealpoint) {
+                    reveals[i].classList.add('active');
+                }
+                else {
+                    reveals[i].classList.remove('active');
+                }
+            }
+        }
+        // Menu Filter Logic
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                menuTabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                tab.classList.add('active');
+
+                const filterValue = tab.getAttribute('data-filter');
+
+                menuItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+
+                    if (filterValue === 'all' || filterValue === itemCategory) {
+                        item.style.display = 'flex';
+                        // Add fade in animation
+                        item.style.opacity = '0';
+                        setTimeout(() => item.style.opacity = '1', 50);
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Run once on load
+        reveal();
+
+        // Menu Modal Logic
+        const modal = document.getElementById("menuModal");
+
+        function openMenuModal() {
+            modal.style.display = "flex";
+            // Prevent background scrolling
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeMenuModal() {
+            modal.style.display = "none";
+            // Restore background scrolling
+            document.body.style.overflow = "auto";
+        }
+
+        // Close modal when clicking outside the image
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                closeMenuModal();
+            }
+        }
+    </script>
+    <script src="js/3d-background.js"></script>
+</body>
+
+</html>
